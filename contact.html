@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CONTACT US</title>
+
+  <style>
+    html, body {
+      margin: 0;
+      height: 100vh;
+      background-color: #f1f1f1;
+      font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+    }
+
+    .logo {
+      height: 100px;
+      width: 160px;
+      padding: 10px;
+    }
+
+    .logodiv {
+      display: grid;
+      place-items: center;
+    }
+
+    /* Top Nav */
+    .nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background-color: #b3a8a8;
+      padding: 10px 20px;
+    }
+
+    .nav h2 {
+      margin: 0;
+      color: #333;
+    }
+
+    /* Back to Home Button */
+    .home a {
+      display: inline-block;
+      padding: 8px 16px;
+      background: green;
+      color: white;
+      font-size: 16px;
+      font-weight: bold;
+      text-decoration: none;
+    }
+
+
+    /* Contact Section */
+    .details {
+      margin: 20px;
+    }
+
+    .contact-section {
+      display: flex;
+      align-items: flex-start;
+      margin: 20px 0;
+    }
+
+    .contact-section img {
+      width: 32px;
+      height: 32px;
+      margin-right: 12px;
+      margin-top: 4px;
+    }
+
+    .contact-section h2 {
+      margin: 0;
+      color: #4eb441;
+      font-size: 20px;
+    }
+
+    .contact-section pre {
+      margin: 5px 0 0 0;
+      font-size: 15px;
+      font-weight: 500;
+      white-space: pre-wrap;
+    }
+
+    /* Navigate Button */
+    .mapbtn .btn {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      margin: 20px auto;
+      width: 350px;
+      padding: 12px;
+      background: green;
+      color: white;
+      font-size: 16px;
+      font-weight: bold;
+      cursor: pointer;
+      text-align: center;
+    }
+
+
+    /* Institutes Table */
+    table.institutes {
+      width: 90%;
+      margin: 50px auto 30px;
+      border-collapse: collapse;
+      background-color: rgb(49, 243, 35);
+    }
+
+    table.institutes td, table.institutes th {
+      border: 2px solid #f4efef;
+      padding: 30px 15px;
+      text-align: center;
+      vertical-align: middle;
+      font-weight: bold;
+      color: #fafbfb;
+      font-size: 18px;
+    }
+
+    table.institutes th {
+      background-color: #1c6c0ec7;
+      color: white;
+      font-size: 28px;
+      padding: 20px;
+    }
+
+    table.institutes tr.light-grey {
+      background-color: green;
+    }
+
+    /* Footer */
+    .footer {
+      margin: 5px auto;
+      padding: 10px;
+      text-align: center;
+      background: #ddd;
+      font-size: 14px;
+    }
+
+    .icon{
+      height: 50px;
+      width: 50px;
+
+    }
+  </style>
+</head>
+<body>
+  <div class="fullpage" style="background-color: rgb(216, 213, 213);">
+
+    <!-- Logo & Admission -->
+    <div class="logodiv" style="background-color: white;">
+      <img class="logo"
+        src="https://ggesgroup.com/wp-content/uploads/2022/09/GGES-LOGO-1.jpg"
+        alt="GGES Logo" />
+      <h2 style="color: rgb(6, 184, 6); background-color: white; margin: 10px 0;">
+        ADMISSION OPEN 2025-26
+      </h2>
+    </div>
+
+    <!-- Top Nav -->
+    <div class="nav">
+      <h2>Contact us</h2>
+      <div class="home">
+        <a href="index.html">Back to Home</a>
+      </div>
+    </div>
+
+    <!-- Contact Details -->
+    <div class="details">
+
+      <div class="contact-section">
+        <img class="icon" src="https://img.icons8.com/ios-filled/50/4caf50/marker.png" alt="Location">
+        <div>
+          <h2>Our Location</h2>
+          <pre>
+Great Ganges Education Complex 22 Km Milestone,
+Kanpur-Lucknow Highway P.O.- Singrausi,
+Distt.- Unnao- 209801 Uttar Pradesh, India
+          </pre>
+        </div>
+      </div>
+
+      <div class="contact-section">
+        <img class="icon" src="https://img.icons8.com/ios-filled/50/4caf50/phone.png" alt="Phone">
+        <div>
+          <h2>Contact Numbers</h2>
+          <pre>9792909666, 9792909888</pre>
+        </div>
+      </div>
+
+      <div class="contact-section">
+        <img class="icon" src="https://img.icons8.com/ios-filled/50/4caf50/new-post.png" alt="Email">
+        <div>
+          <h2>Email</h2>
+          <pre>admin@ggesgroup.com</pre>
+        </div>
+      </div>
+    </div>
+
+    <!-- Google Maps -->
+    <div class="mapbtn">
+      <a href="https://goo.gl/maps/6oraKWhvqgAEu4SBA" target="_blank" style="text-decoration: none;">
+        <div class="btn">CLICK TO NAVIGATE ON GOOGLE MAPS</div>
+      </a>
+
+      <div class="map" style="display: grid; place-items: center;">
+        <img height="800px" width="1200px"
+          src="https://ggesgroup.com/wp-content/uploads/2023/01/gges-contact-us-map-1536x1113.jpg"
+          alt="map">
+      </div>
+    </div>
+
+    <!-- Institutes Table -->
+    <div class="inst">
+      <table class="institutes">
+        <tr>
+          <th colspan="4">Institutes Run By GGES</th>
+        </tr>
+        <tr class="light-grey">
+          <td>Mount Litera Zee School</td>
+          <td>Kanpur Institute of Management Studies</td>
+          <td>Great Ganges Institute of Technology</td>
+          <td>Zee College of Pharmacy</td>
+        </tr>
+      </table>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <div class="footer">
+    <p>
+      Copyright © 2024 Great Ganges Education Society. All Rights Reserved
+    </p>
+  </div>
+</body>
+</html>

@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Management</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+    background: linear-gradient(to right, rgb(118, 109, 109),white,rgb(82, 73, 73));
+
+      margin: 0;
+      padding: 20px 0;
+    }
+
+    /* MANAGEMENT TABLE STYLE */
+    table.management {
+      width: 90%;
+      margin: 30px auto;
+      border-collapse: collapse;
+      background-color: white;
+    }
+
+    table.management td, table.management th {
+    
+      padding: 15px;
+      text-align: center;
+      vertical-align: middle;
+    }
+
+    table.management th {
+      background-color: #aa9f9f;
+      color: rgb(253, 255, 253);
+      font-size: 28px;
+      padding: 20px;
+    }
+
+    table.management td b {
+      color: #0a0a0bf2;
+      font-size: 18px;
+    }
+
+    table.management tr.light-grey {
+      background-color: #f0f0f0;
+    }
+
+    table.management tr.light-blue {
+      background-color: rgb(205, 198, 198);
+    }
+
+    /* INSTITUTES TABLE STYLE */
+    table.institutes {
+      width: 90%;
+      height: 100%;
+      margin: 50px auto 30px; /* more top margin to separate from management table */
+      border-collapse: collapse;
+      background-color: rgb(49, 243, 35);
+    }
+
+    table.institutes td, table.institutes th {
+      border: 2px solid #f4efef;
+      padding: 30px 15px; /* increased vertical padding for height */
+      text-align: center;
+      vertical-align: middle;
+      font-weight: bold;
+      color: #fafbfb;
+      font-size: 18px;
+      height: 90%;
+    }
+
+    table.institutes th {
+      background-color: #1c6c0ec7;
+      color: white;
+      font-size: 28px;
+      padding: 20px;
+    }
+
+    table.institutes tr.light-grey {
+      background-color:  #1c6c0ec7;
+    }
+
+    .nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background-color: #faaf0c00;
+      padding: 10px 20px;
+    }
+
+    .nav h2 {
+      margin: 0;
+      color: #333;
+    }
+
+    .home a {
+      display: inline-block;
+      padding: 8px 16px;
+      background: rgba(0, 128, 0, 0);
+      color: white;
+      font-size: 16px;
+      font-weight: bold;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+
+    <div class="nav">
+      <div class="home">
+        <a href="index.html">←Back to Home</a>
+      </div>
+    </div>
+
+  <!-- MANAGEMENT TABLE -->
+  <table class="management">
+    <tr>
+      <th colspan="3">MANAGEMENT</th>
+    </tr>
+
+    <tr class="light-blue">
+      <td><b>Shri T.R. Verma</b></td>
+      <td>Educationist with more than 30 years of teaching experience</td>
+      <td>Chairman</td>
+    </tr>
+
+    <tr class="light-grey">
+      <td><b>Mr. Santosh Kumar Gupta</b></td>
+      <td>Reputed person with vast experience in Education Industry</td>
+      <td>Co-Chairman</td>
+    </tr>
+
+    <tr class="light-blue">
+      <td><b>Mrs. Neena Verma</b></td>
+      <td>Educationist with over 20 years of experience in teaching and running educational institutes</td>
+      <td>Secretary</td>
+    </tr>
+
+    <tr class="light-grey">
+      <td><b>Mr. Kumar Akshay</b></td>
+      <td>B.Tech (VIT Vellore), MBA (IE Business School, Spain). Experienced in managing educational institutes.</td>
+      <td>Jt. Secretary</td>
+    </tr>
+
+    <tr class="light-blue">
+      <td><b>Mr. Sanjay Gupta</b></td>
+      <td>Renowned person with huge experience in the Education Industry</td>
+      <td>Treasurer</td>
+    </tr>
+  </table>
+
+  <!-- INSTITUTES TABLE -->
+  <table class="institutes">
+    <tr>
+      <th colspan="4">Institutes Run By GGES</th>
+    </tr>
+
+    <tr class="light-grey">
+      <td>Mount Litera Zee School</td>
+      <td>Kanpur Institute of Management Studies</td>
+      <td>Great Ganges Institute of Technology</td>
+      <td>Zee College of Pharmacy</td>
+    </tr>
+  </table>
+
+</body>
+</html>
